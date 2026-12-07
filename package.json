@@ -16,7 +16,7 @@
     "db:seed": "tsx scripts/seed.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.133.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "@electric-sql/pglite": "^0.5.9",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
